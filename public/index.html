@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                <span>Tech Store</span>
+            </div>
+            <div class="filters">
+                <select id="category-filter" aria-label="Category Filter">
+                    <option value="">All Categories</option>
+                    <option value="Budget / Entry-Level">Budget / Entry-Level</option>
+                    <option value="Mid-Range">Mid-Range</option>
+                    <option value="Premium">Premium</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="hero">
+            <h2>Find your next device.</h2>
+            <p>Explore our wide collection of smartphones from budget to premium.</p>
+        </div>
+
+        <div id="product-grid" class="grid">
+            <!-- Products will be injected here -->
+        </div>
+
+        <div class="pagination-container">
+            <div id="loading-spinner" class="spinner" style="display: none;"></div>
+            <div id="pagination-controls" class="pagination-controls" style="display: none;">
+                <button id="prev-btn" class="btn outline" disabled>&laquo; Prev</button>
+                <span id="page-indicator" class="page-indicator">Page 1</span>
+                <button id="next-btn" class="btn outline">Next &raquo;</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Tech Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
